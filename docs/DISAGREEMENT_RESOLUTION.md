@@ -22,7 +22,7 @@ The two annotators disagreed on **332 of 901 tiles**. The `final` label was set 
 | Rule (`resolution`) | Tiles | What it means |
 |---|---|---|
 | accepted_person1 | 118 | One annotator gave a class, the other said unsure. The class was kept. |
-| industrial_rule | 56 | The tile includes large roofs or plant spaces, so it is Industrial under the Industrial rule. |
+| industrial_rule | 56 | The tile is dominated by large roofs, warehouses or factories, so it is Industrial. |
 | unsure | 49 | Neither annotator could settle it, or a re-check showed no class covered more than half the tile. Left out of the labelled set. |
 | accepted_claude | 38 | Person 1 said unsure and the second annotator gave a class. That class was kept. |
 | conflict_old_review | 30 | Different real classes. An earlier image review of those tiles was used. |
